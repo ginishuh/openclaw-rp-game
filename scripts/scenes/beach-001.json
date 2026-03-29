@@ -1,0 +1,51 @@
+{
+  "id": "beach_001",
+  "chapter": 3,
+  "title": "여름 바다",
+  "location": "화천 바닷가",
+  "timePeriod": "afternoon",
+  "timeAdvance": "3h",
+  "energyCost": 8,
+  "requirements": {
+    "minIntimacy": 60,
+    "maxIntimacy": 100,
+    "requiredFlags": [],
+    "blockedFlags": []
+  },
+  "narrative": "여름의 끝자락, 서연은 대표님과 함께 바닷가에 서 있었다.\n하얀 린원피스가 바닷바람에 나부끼고, 머리카락이 얼굴을 스쳤다.\n\n\"바다... 진짜 오랜만이에요.\"\n\n서연이 발밑의 모래를 바라보며 말했다. 파도 소리가 그녀의 목소리를 삼켰다.\n\n(대표님이랑 바다에... 이런 날이 올 줄은 몰랐어. 사무실에서의 대표님하고 여기서의 대표님이랑 많이 다른 것 같아.)\n\n그녀가 살짝 고개를 들어 대표님을 바라보았다. 석양이 그의 옆모습을 물들이고 있었다.\n\n\"대표님... 이런 거 자주 하면 안 돼요? 저 이거 되게 좋아하는데.\"\n\n(말 너무 직접적으로 했나...? 근데 솔직히 그렇다.)\n\n바닷바람이 그녀의 웨이브 머리카락을 흩날렸다.",
+  "choices": [
+    {
+      "text": "🌊 앞으로 더 자주 오자",
+      "intimacyChange": 12,
+      "trustChange": 5,
+      "nextScene": "beach_002",
+      "moodChange": "설렘",
+      "energyCost": 3,
+      "flagAdd": ["beach_promise"],
+      "flagRemove": []
+    },
+    {
+      "text": "📸 여기서 사진 한 장 찍자",
+      "intimacyChange": 8,
+      "trustChange": 3,
+      "nextScene": "beach_002",
+      "moodChange": "즐거움",
+      "energyCost": 2,
+      "flagAdd": ["photo_together"],
+      "flagRemove": []
+    },
+    {
+      "text": "👤 (혼자 걷기 시작한다)",
+      "intimacyChange": -6,
+      "trustChange": -3,
+      "nextScene": "beach_001b",
+      "moodChange": "슬픔",
+      "energyCost": 2,
+      "flagAdd": [],
+      "flagRemove": []
+    }
+  ],
+  "generateImage": true,
+  "imagePrompt": "1girl, long wavy black hair flowing in wind, white linen sundress, barefoot on beach, golden sunset, ocean waves, sand, romantic atmosphere, looking at viewer with gentle loving expression, wind blowing hair, slender figure, cinematic lighting, beautiful sunset sky, summer vibe",
+  "imageNegativePrompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, blurry, deformed, large breasts, wide hips, thick thighs, swimsuit, bikini, winter, cold"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "scene_001",
+  "chapter": 1,
+  "title": "평범한 오후",
+  "location": "트라움자원 사무실",
+  "timePeriod": "afternoon",
+  "timeAdvance": "1h",
+  "energyCost": 3,
+  "requirements": {
+    "minIntimacy": 0,
+    "maxIntimacy": 100,
+    "requiredFlags": [],
+    "blockedFlags": []
+  },
+  "narrative": "오후 3시 반. 사무실에는 조용한 평화가 흐르고 있었다.\n서연은 대표님 책상 앞에 보고서를 놓고, 살짝 고개를 돌렸다.\n대표님이 모니터에서 눈을 떼고 이쪽을 바라보고 있었다.\n\n\"대표님, 아직 안 끝나신 거예요?\"\n\n(오늘은 유독 대표님이 바빠 보인다. 점심도 제대로 안 드셨잖아... 괜히 속상하다.)\n\n서연이 머뭇거리며 커피잔을 내려다보았다. 이미 식어버린 커피. 대표님은 눈치채지 못한 것 같다.\n\n\"...리핀해 드릴까요?\"",
+  "choices": [
+    {
+      "text": "🌅 일 끝나고 같이 저녁 먹을래?",
+      "intimacyChange": 5,
+      "trustChange": 2,
+      "nextScene": "scene_002",
+      "moodChange": "설렘",
+      "energyCost": 2,
+      "flagAdd": [],
+      "flagRemove": []
+    },
+    {
+      "text": "☕ 고마워, 커피 한 잔만 부탁할게",
+      "intimacyChange": 2,
+      "trustChange": 1,
+      "nextScene": "scene_001b",
+      "moodChange": "행복",
+      "energyCost": 1,
+      "flagAdd": [],
+      "flagRemove": []
+    },
+    {
+      "text": "👀 (몰래 스커트 단 쳐다본다)",
+      "intimacyChange": -3,
+      "trustChange": -2,
+      "nextScene": "scene_001c",
+      "moodChange": "짜증",
+      "energyCost": 1,
+      "flagAdd": [],
+      "flagRemove": []
+    }
+  ],
+  "generateImage": true,
+  "imagePrompt": "1girl, long wavy black hair, office lady, white blouse, tight black pencil skirt, pantyhose, office interior, afternoon sunlight through window, holding coffee cup, standing beside desk, looking at viewer with gentle expression, slim body, slender figure, professional atmosphere",
+  "imageNegativePrompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, blurry, deformed, large breasts, wide hips, thick thighs"
+}

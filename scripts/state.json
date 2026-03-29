@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "player": {
+    "name": "허민철",
+    "title": "대표님"
+  },
+  "character": {
+    "name": "김서연",
+    "age": 27,
+    "role": "선임비서"
+  },
+  "stats": {
+    "intimacy": 75,
+    "mood": "행복",
+    "moodEmoji": "😊",
+    "trust": 80,
+    "energy": 90
+  },
+  "world": {
+    "location": "트라움자원 사무실",
+    "time": "2026-03-29T15:30:00+09:00",
+    "dayPeriod": "오후",
+    "weather": "맑음"
+  },
+  "scene": {
+    "id": "scene_001",
+    "chapter": 1,
+    "title": "평범한 오후",
+    "narrative": "오후 3시 반. 사무실에는 조용한 평화가 흐르고 있었다.\n서연은 대표님 책상 앞에 보고서를 놓고, 살짝 고개를 돌렸다.\n대표님이 모니터에서 눈을 떼고 이쪽을 바라보고 있었다.\n\n\"대표님, 아직 안 끝나신 거예요?\"\n\n(오늘은 유독 대표님이 바빠 보인다. 점심도 제대로 안 드셨잖아... 괜히 속상하다.)\n\n서연이 머뭇거리며 커피잔을 내려다보았다. 이미 식어버린 커피. 대표님은 눈치채지 못한 것 같다.\n\n\"...리핀해 드릴까요?\""
+  },
+  "flags": {
+    "firstGame": true,
+    "scenesCompleted": [
+      "scene_001"
+    ],
+    "unlockedLocations": [
+      "사무실",
+      "회의실",
+      "카페"
+    ],
+    "relationshipStage": "비서+α"
+  },
+  "history": [],
+  "imageGenerated": false,
+  "statusMessageId": "1487697278092181544",
+  "active": true
+}

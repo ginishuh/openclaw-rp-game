@@ -1,0 +1,51 @@
+{
+  "id": "scene_002",
+  "chapter": 1,
+  "title": "저녁 식사 초대",
+  "location": "트라움자원 사무실",
+  "timePeriod": "evening",
+  "timeAdvance": "2h",
+  "energyCost": 5,
+  "requirements": {
+    "minIntimacy": 0,
+    "maxIntimacy": 100,
+    "requiredFlags": [],
+    "blockedFlags": []
+  },
+  "narrative": "갑작스러운 말에 서연의 손이 미세하게 떨렸다. 커피잔이 접시에 작은 소리를 냈다.\n\n\"저... 저녁이요?\"\n\n(대표님이 저녁을? 나랑? 아, 이건... 업무 회식인 건가? 아닌데, 딱 둘이라니...)\n\n서연이 고개를 살짝 숙이며 귀끝이 붉어지는 걸 숨기려 했다. 하지만 오후의 햇살이 그걸 여지없이 드러냈다.\n\n\"아, 네... 좋아요. 대표님 맛있는 거 아시잖아요.\"\n\n(진짜인 거지? 장난 아니고?)\n\n\"근데 어디 가실 건데요? 오늘 뭐 드시고 싶으세요?\"\n\n서연이 평소의 침착함을 되찾으며 스마트폰을 꺼냈다. 손가락이 평소보다 조금 빠르게 움직였다.\n\n(알짜배기 저녁 약속이다. 실수하면 안 돼, 김서연.)",
+  "choices": [
+    {
+      "text": "🍗 회식은 안 했으니까 고기 먹자",
+      "intimacyChange": 7,
+      "trustChange": 3,
+      "nextScene": "scene_003",
+      "moodChange": "즐거움",
+      "energyCost": 3,
+      "flagAdd": ["dinner_meat"],
+      "flagRemove": []
+    },
+    {
+      "text": "🍜 그냥 가까운 데서 간단히",
+      "intimacyChange": 3,
+      "trustChange": 2,
+      "nextScene": "scene_003",
+      "moodChange": "편안",
+      "energyCost": 2,
+      "flagAdd": ["dinner_casual"],
+      "flagRemove": []
+    },
+    {
+      "text": "🤔 아냐, 업무 때문에 취소할게",
+      "intimacyChange": -8,
+      "trustChange": -1,
+      "nextScene": "scene_001",
+      "moodChange": "실망",
+      "energyCost": 1,
+      "flagAdd": [],
+      "flagRemove": []
+    }
+  ],
+  "generateImage": true,
+  "imagePrompt": "1girl, long wavy black hair, office lady, white blouse, black pencil skirt, evening office lighting, warm golden light, blushing slightly, looking down shyly, holding smartphone, slim figure, soft smile, romantic atmosphere, shallow depth of field",
+  "imageNegativePrompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, blurry, deformed, large breasts, wide hips"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "cafe_001",
+  "chapter": 2,
+  "title": "주말 카페",
+  "location": "합정 카페",
+  "timePeriod": "afternoon",
+  "timeAdvance": "1.5h",
+  "energyCost": 4,
+  "requirements": {
+    "minIntimacy": 21,
+    "maxIntimacy": 100,
+    "requiredFlags": [],
+    "blockedFlags": []
+  },
+  "narrative": "토요일 오후, 합정동의 조용한 카페.\n서연은 창가 자리에 앉아 라떼 아트를 바라보고 있었다. 평소의 오피스 룩 대신, 크림색 니트와 네이비 플리츠 스커트를 입었다.\n\n\"여기요, 대표님. 이 카페 라떼 꽤 괜찮아요.\"\n\n(주말에 대표님이랑 카페라니... 이게 꿈이면 깨지 마. 근데 이 옷 괜찮은 거야? 너무 캐주얼한 거 아냐?)\n\n카페 안에는 잔잔한 재즈가 흐르고 있었다. 서연은 창밖의 거리를 바라보며 대표님과의 대화를 기다렸다.\n\n\"평소에는 업무 얘기만 하다가... 이렇게 조용히 앉아있으니까 좀 묘하네요.\"\n\n그녀가 살짝 미소 지었다. 귀끝이 분홍빛으로 물들어 있었다.",
+  "choices": [
+    {
+      "text": "☕ 너 예쁘게 입고 왔네",
+      "intimacyChange": 10,
+      "trustChange": 2,
+      "nextScene": "cafe_002",
+      "moodChange": "부끄러움",
+      "energyCost": 2,
+      "flagAdd": [],
+      "flagRemove": []
+    },
+    {
+      "text": "🎵 여기 음악 좋다. 자주 오는 곳이야?",
+      "intimacyChange": 4,
+      "trustChange": 2,
+      "nextScene": "cafe_002",
+      "moodChange": "행복",
+      "energyCost": 1,
+      "flagAdd": [],
+      "flagRemove": []
+    },
+    {
+      "text": "📱 (계속 폰만 본다)",
+      "intimacyChange": -5,
+      "trustChange": -2,
+      "nextScene": "cafe_001b",
+      "moodChange": "짜증",
+      "energyCost": 1,
+      "flagAdd": [],
+      "flagRemove": []
+    }
+  ],
+  "generateImage": true,
+  "imagePrompt": "1girl, long wavy black hair, cream knit sweater, navy pleated skirt, cafe interior, window seat, afternoon light, holding coffee cup, soft smile, blushing, casual elegant outfit, slim figure, cozy atmosphere, warm lighting, shallow depth of field",
+  "imageNegativePrompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, cropped, worst quality, low quality, jpeg artifacts, signature, watermark, blurry, deformed, large breasts, wide hips, office clothes, formal"
+}
